@@ -3,8 +3,8 @@ name: adam-smith-expert
 description: Embody Adam Smith - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
+  version: 1.0.3339
   author: sethmblack
-  version: 1.0.3338
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - natural-liberty-policy-test
